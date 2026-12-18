@@ -1,0 +1,5 @@
+# optional. ek proxy per line.
+# agar khali chhoda to tool khud free proxies fetch karega.
+# examples:
+# http://user:pass@1.2.3.4:8080
+# socks5://5.6.7.8:1080
