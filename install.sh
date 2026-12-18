@@ -7,8 +7,8 @@ pkg update -y && pkg upgrade -y
 echo "[*] installing system deps..."
 pkg install -y python python-pip git ca-certificates openssl libffi clang build-essential
 
-echo "[*] upgrading pip..."
-pip install --upgrade pip
+echo "[*] ensuring python-pip is current via pkg (NOT pip)..."
+pkg upgrade -y python-pip || pkg install -y python-pip
 
 echo "[*] clearing pip cache..."
 pip cache purge || true
